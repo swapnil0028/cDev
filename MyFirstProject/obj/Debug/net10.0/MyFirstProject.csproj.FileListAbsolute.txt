@@ -1,0 +1,14 @@
+/Users/swapnilgaikwad/cDev/MyFirstProject/bin/Debug/net10.0/MyFirstProject
+/Users/swapnilgaikwad/cDev/MyFirstProject/bin/Debug/net10.0/MyFirstProject.deps.json
+/Users/swapnilgaikwad/cDev/MyFirstProject/bin/Debug/net10.0/MyFirstProject.runtimeconfig.json
+/Users/swapnilgaikwad/cDev/MyFirstProject/bin/Debug/net10.0/MyFirstProject.dll
+/Users/swapnilgaikwad/cDev/MyFirstProject/bin/Debug/net10.0/MyFirstProject.pdb
+/Users/swapnilgaikwad/cDev/MyFirstProject/obj/Debug/net10.0/MyFirstProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/swapnilgaikwad/cDev/MyFirstProject/obj/Debug/net10.0/MyFirstProject.AssemblyInfoInputs.cache
+/Users/swapnilgaikwad/cDev/MyFirstProject/obj/Debug/net10.0/MyFirstProject.AssemblyInfo.cs
+/Users/swapnilgaikwad/cDev/MyFirstProject/obj/Debug/net10.0/MyFirstProject.csproj.CoreCompileInputs.cache
+/Users/swapnilgaikwad/cDev/MyFirstProject/obj/Debug/net10.0/MyFirstProject.dll
+/Users/swapnilgaikwad/cDev/MyFirstProject/obj/Debug/net10.0/refint/MyFirstProject.dll
+/Users/swapnilgaikwad/cDev/MyFirstProject/obj/Debug/net10.0/MyFirstProject.pdb
+/Users/swapnilgaikwad/cDev/MyFirstProject/obj/Debug/net10.0/MyFirstProject.genruntimeconfig.cache
+/Users/swapnilgaikwad/cDev/MyFirstProject/obj/Debug/net10.0/ref/MyFirstProject.dll
